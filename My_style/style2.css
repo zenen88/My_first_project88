@@ -1,0 +1,734 @@
+@import url('https://fonts.googleapis.com/css2?family=Momo+Trust+Display&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Momo+Trust+Display&family=Special+Gothic:wght@400..700&display=swap');
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --main-color: rgb(55,82,131);
+}
+
+body {
+    font-family: 'Momo Trust Display';
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+@media (min-width:768px) and (max-width : 991px) {
+    .container {
+        width: 750px;
+    }
+}
+@media (min-width:992px) and (max-width : 1199px) {
+    .container {
+        width: 970px;
+    }
+}
+@media (min-width:1200px) { 
+    .container {
+        width: 1170px;
+    }
+}
+
+
+
+/* start header styly */
+
+header {
+    height: 95px;
+    z-index: 1000;
+    position: relative;
+    background-color: rgb(247, 243, 243);
+    border-bottom:1px solid rgb(224, 219, 219);
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    background-color: rgb(247, 243, 243);
+}
+header .container .search .sear {
+    border-radius: 5px;
+    width: 350px;
+    height: 35px;
+    border: 1px solid rgb(55,82,131,0.3);
+    color: var(--main-color);
+    font-weight: bold;
+    padding-left: 5px;
+    align-items: center;
+}
+.search form {
+    font-size: 0;
+}
+header .container .search .sub {
+    border-radius: 5px;
+    height: 35px;
+    width: 50px;
+    border: 1px solid rgb(55,82,131,0.3);
+    color: var(--main-color);
+    font-weight:bold;
+    align-items: center;
+}
+header .container .search .sub:hover {
+    background-color: #dbd7d7;
+    scale: 1.1;
+}
+
+
+li {
+    list-style:none;
+}
+a {
+    text-decoration: none;
+}
+
+header .container nav ul {
+    display: flex;
+}
+header .container nav ul li a{
+    display: block;
+    padding: 20px;
+    font-size: 19px;
+    color: rgb(55,82,131);
+    transition: 0.3s;
+}
+header .container nav ul li a:active,
+header .container nav ul li a:hover {
+    color: white;
+    background-color: var(--main-color);
+}
+
+
+/* from here */
+.drop_list {
+    position: relative;
+}
+/* to make it slower */
+.drop_list::after {
+    content: '';
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    height: 15px;
+}
+
+.drop_list:hover::after {
+    display: block;
+}
+
+.drop_list .drop_down {
+    width: 180px;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background: white;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+    border-radius: 6px;
+    padding: 8px 0;
+    margin: 4px 0 0 0;
+    display: none;
+    border: 1px solid #e0e0e0;
+}
+
+.drop_list:hover .drop_down {
+    display: block;
+}
+
+.drop_list .drop_down li a {
+    display: block;
+    padding: 12px 20px;
+    font-size: 16px;
+    color: rgb(55,82,131);
+    transition: all 0.3s ease;
+    border-left: 3px solid transparent;
+}
+
+.drop_list .drop_down li a:hover {
+    color: white;
+    background-color: var(--main-color);
+    padding-left: 25px;
+    border-left-color: white;
+}
+
+/* Add a smooth arrow to the dropdown trigger */
+.drop_list > a::after {
+    content: " ▼";
+    font-size: 12px;
+    margin-left: 5px;
+}
+header .container img {
+    width: 85px;
+    background-color: transparent;
+    mix-blend-mode: multiply;
+}
+@media (max-width:768px) {
+    header .container img{
+        display: none;
+    }
+    header .container nav ul li a {
+        display: none;
+    } 
+      nav:hover .all_ul {
+        display: flex;
+        flex-direction: column;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        background: white;
+        width: 200px;
+        box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+    nav:hover .all_ul li a {
+        display: block;  /* Show the links when menu is open */
+    }
+}
+/* to here */
+
+.hero-info {
+    font-weight: 600;
+    color: var(--main-color);
+}
+
+@media (max-width:768px) {
+    header .container nav{
+        display: flex;
+        justify-content:left;
+        width: 100%;   
+    } 
+    header .social {
+        display: flex;
+    }
+    .search form {
+        display: none;
+    }
+}
+.nav-tog {
+    color: var(--main-color);
+}
+.nav-tog:hover {
+    scale: 1.1;
+    cursor: pointer;
+}
+
+.nav-tog:hover + ul {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 100%;
+    left: 0;
+}
+
+@media (min-width:768px) {
+    .nav-tog {
+        display: none;
+    }
+    
+}
+ 
+.nav-tog:hover + .all_ul {
+    display: flex;
+}   
+
+header .social a i {
+    color: var(--main-color);
+    font-size: 22px;
+}
+header .social a i:hover {
+    color: rgb(40, 61, 100);
+    scale: 1.1;
+}
+
+.container {
+   margin-left: auto;
+   margin-right: auto; 
+   padding-right: 15px;
+   padding-left: 15px;
+}
+/* end header styly */
+
+
+/* start courses section  */
+.courses {
+    background-color: #f5f5f5;
+}
+
+.courses .container .courses-title {
+    padding-top: 20px;
+}
+
+.course {
+    padding: 20px;
+}
+.course {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+@media(max-width:768px) {
+    .all-courses {
+        flex-direction: column;
+        gap: 20px;
+    }
+}
+
+
+.courses .container .courses-title h2 {
+    color: var(--main-color);
+    margin-bottom: 20px;
+    font-size: 30px;
+    font-family: 'Momo Trust Display';
+    text-align: center;
+}
+
+.courses .container .courses-title p {
+    text-align: center;
+    font-family:'Special Gothic';
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.all-courses {
+    padding: 50px 0;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    position: relative;
+}
+
+.course {
+    width: 250px;
+    height: 250px;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.course:hover {
+    transform: translatey(-10px);
+    scale: 1.02;
+    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.234);
+}
+
+.course h3 {
+    margin: 15px 0 10px 0;
+}
+
+.html-course h3 ,.a-html{
+    color: orangered;
+} 
+
+.html-course .button-html {
+    background: linear-gradient(135deg, #e08208, #db4f09);
+    transition: 0.3s;
+}
+.html-course .button-html:hover {
+    background: linear-gradient(135deg, #985d11, #b44b17);
+    scale: 1.05;
+}
+.css-course h3 ,.a-css{
+    color: rgb(85,26,139);
+} 
+
+.css-course .button-css {
+    background: linear-gradient(135deg, #8e0ccb, #7107ae);
+    transition: 0.3s;
+
+}
+.css-course .button-css:hover {
+    background: linear-gradient(135deg, #5c117f, #7405b5);
+    scale: 1.05;
+
+}
+.js-course h3 ,.a-js{
+    color: rgb(237, 241, 7);
+} 
+
+.js-course .button-js {
+    background: linear-gradient(135deg, #d6e713, #bec209);
+    transition: 0.3s;
+}
+.js-course .button-js:hover {
+    background: linear-gradient(135deg, #6c7418, #bec209);
+    scale: 1.05;
+}
+.course p {
+    margin: 0 0 15px 0;
+}
+.course button {
+    padding: 8px 20px;
+    background: linear-gradient(135deg, #070b5e, #12558c);
+    color: white;
+    font-weight: 700;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.all-courses a i {
+    font-size: 60px;
+    transition: 0.3s;
+
+}
+/* end courses section  */
+
+/* start prices section */
+
+.prices-section {
+    padding: 70px 0;
+    background-color: #e9eff5;
+}
+
+.prices-section h2 {
+    text-align: center;
+    color: var(--main-color);
+    font-size: 30px;
+    margin-bottom: 15px;
+    font-family: "momo trust display";
+}
+
+.prices-section .p-section {
+    text-align: center;
+    font-family:'Special Gothic';
+    font-weight: 600;
+    font-size: 20px;
+
+}
+
+.prices-section .container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(350px , 1fr));
+    gap: 20px;
+    padding: 50px 0;
+    justify-content: center;
+}
+
+.plan {
+    background-color: white;
+    width: 300px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-align: center;
+    padding: 20px;
+    transition: 0.4s;
+    max-width: 400px;
+    overflow: hidden;
+    width: 100%; /* Use full grid cell width */
+    max-width: 300px; /* But limit maximum width */
+    margin: 0 auto;
+}
+
+.plan:hover {
+    transform: translateY(-10px);
+    scale: 1.05;
+    box-shadow: 0 4px 10px rgba(12, 28, 101, 0.617);
+}
+
+@media(max-width:768px) {
+
+    .container .plan {
+        display: flex;
+        flex-direction: column;
+    }
+    .plan:hover {
+    transform: translateY(-10px);
+    scale: 1;
+    box-shadow: 0 4px 10px rgba(12, 28, 101, 0.617);
+}
+}
+
+.plan h3 {
+    margin: 13px 0;
+    color: var(--main-color);
+} 
+
+.plan .icon i {
+    font-size: 50px;
+    margin-bottom: 10px;
+}
+
+.plan .price {
+    font-size: 15px;
+    margin: 10px 0;
+    font-weight: bold;
+}
+
+.plan .price :first-child {
+    color: var(--main-color);
+    font-size: 20px;
+}
+
+.plan .detail ul {
+    text-align: left;
+    margin: 20px 0;
+    padding:0 20px;
+    border: 1px solid rgba(85, 81, 155, 0.191);
+    border-radius: 12px;
+}
+.plan .detail ul li {
+    list-style:disc;
+    margin: 8px 0;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.plan .detail ul li:hover {
+    background-color: #eeeaeaa6;
+    border-radius:12px ;
+    cursor: pointer;
+}
+
+.plan button {
+    padding: 12px 0;
+    width: 100%;
+    border: none;
+    border-radius: 15px;
+    background-color: var(--main-color);
+    color:white;
+    font-size: 18px;
+    font-weight: bold;
+    display:block;
+}
+
+.plan button:hover {
+    background-color: rgb(51, 51, 99);
+    cursor: pointer;
+}
+/* end prices section */
+
+
+/* start footer section */
+
+footer {
+    padding: 50px 0;
+    background-color: #0A1431;
+    border-top: solid 6px white;
+}
+
+footer hr {
+    margin: 10px 200px 0 200px;
+}
+
+footer .container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px,1fr));
+    gap: 15px;
+    text-align: center;
+    align-items: center;
+}
+
+footer .container .section h2 {
+    color: #bec6dd;
+    font-size: 20px;
+}
+
+footer .container .section p {
+    color: rgba(255, 255, 255, 0.884);
+    margin-top: 10px;
+    line-height: 1.4;
+    width: 90%;
+}
+
+footer .container .section a{
+    color: rgba(255, 255, 255, 0.884);
+    display: block;
+    padding-top: 10px;
+    transition: 0.3s;
+    position: relative;
+    padding: 5px;
+}
+
+footer .container .section a:hover {
+    background-color: var(--main-color);
+    color: white;
+    padding: 8px;
+}
+
+footer .container .section li {
+    border-bottom: solid 1px rgba(243, 243, 243, 0.171);
+    width: 90%;
+    padding: 10px;
+    line-height: 1.5;
+}  
+footer .container .section .ser li {
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.884);
+}
+
+footer .container .section-sign {
+    margin-top: 30px;
+     display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    grid-column: 1 / -1;
+}
+
+footer .container .section-sign h2 {
+    padding-bottom: 15px;
+    color: white;
+}
+
+.section-sign .letter form {
+    display: flex;
+    flex-direction: column;
+    padding: 15px;
+    border: 2px dashed rgba(214, 209, 209, 0.506);
+    border-radius: 13px;
+}
+
+.section-sign .letter form input {
+    width: 300px;
+    height: 30px;
+    margin: 4px 0;
+    border-radius: 8px;
+    caret-color: var(--main-color);
+    padding-left: 4px;
+}
+
+.section-sign .letter form input[type = "email"]:focus,
+.section-sign .letter form input[type = "password"]:focus {
+    outline: none;
+}
+
+.section-sign .letter form input[type = "email"],
+.section-sign .letter form input[type = "password"] {
+    padding: 15px;
+}
+
+.section-sign .letter form input[type = "submit"] {
+    cursor: pointer;
+    color: white;
+    font-size: 15px;
+    font-weight: 700;
+    background-color:#617ac4;
+    border: none;
+    padding : none;
+    transition: 0.3s;
+}
+.section-sign .letter form input[type = "submit"]:hover {
+    background-color:#465991;
+    scale: 1.05;
+}
+
+.section-sign .letter a {
+    display: block;
+    padding-top: 10px;
+    color: white;
+    font-size: 15px;
+    font-weight: 100;
+    transition: 0.3s;
+}
+.section-sign .letter a:hover {
+    scale:1.05;
+    color: rgb(184, 180, 180);
+}
+
+@media (max-width: 768px) {
+    footer .container {
+        display: flex !important;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        gap: 30px;
+    }
+    
+    footer .container .section {
+        width: 100%;
+        max-width: 300px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    footer .container .section ul {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+    }
+    
+    footer .container .section li {
+        display: flex;
+        justify-content: center;
+        width: 100%;
+    }
+    
+    footer .container .section-sign {
+        grid-column: 1 !important;
+        align-items: center;
+        width: 100%;
+    }
+    
+    .section-sign .letter {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+/* end footer section */
+
+
+/* brn start */
+.btn-whats {
+    position: fixed;
+    bottom: 30px;
+    left: 30px;    
+    background-color: #25D366;
+    color: white;
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.3s;
+    box-shadow: 0 1px 3px #e7e2e252;
+}
+.btn-whats i {
+    font-size: 35px;
+}
+.btn-whats:hover {
+    scale: 1.1;
+    background-color: #20a250;
+
+}
+
+.btn-chat {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;    
+    background-color: var(--main-color);
+    color: white;
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.3s;
+    box-shadow: 0 1px 3px #e7e2e252;
+}
+.btn-chat i {
+    font-size: 35px;
+}
+.btn-chat:hover {
+    scale: 1.1;
+    background-color: darkblue;
+}
+/* brn end */
+
+
